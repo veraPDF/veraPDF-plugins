@@ -123,8 +123,7 @@ public class MediaConchExtractor extends AbstractEmbeddedFileFeaturesExtractor {
 	}
 
 	private boolean isValidType(String type) {
-		return type.toLowerCase().startsWith("video/");
+		return type.toLowerCase(Locale.ROOT).startsWith("video/");
 	}
 
 }
-
